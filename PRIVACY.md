@@ -36,4 +36,4 @@ You can delete a session in the Calendar tab on your iPhone. Deleting Nosedown f
 
 If this policy changes, the effective date above will change with it.
 
-For privacy questions, [open an issue](https://github.com/ntwkrgr/nosedown-support/issues). Issues are public, so please leave out personal details.
+For privacy questions, email [nosedown@arcanine.net](mailto:nosedown@arcanine.net).
