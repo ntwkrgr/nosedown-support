@@ -4,7 +4,7 @@ Nosedown is an Apple Watch app that counts pushups and times planks, with an iPh
 
 To get help or suggest something, email [nosedown@arcanine.net](mailto:nosedown@arcanine.net) or [open an issue](https://github.com/ntwkrgr/nosedown-support/issues). If you're reporting a problem, include your Apple Watch and iPhone models and their software versions. Issues are public, so please leave personal details out of them.
 
-The [privacy policy](PRIVACY.md) is here too.
+The [privacy policy](PRIVACY.md) and the [disclaimer](DISCLAIMER.md) are here too.
 
 ## Common questions
 
