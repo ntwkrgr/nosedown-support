@@ -16,7 +16,7 @@ During a session, the Watch reads wrist motion to count pushups and to detect th
 
 With your permission, Nosedown saves each session to Apple Health as a workout. During a session it reads heart rate and active energy so that they are part of that workout. Nosedown keeps no copy of them and uses them for nothing else.
 
-If you decline, sessions work without Health.
+If you decline, sessions still work, but counting can stop while your wrist is down.
 
 ## Purchases, analytics, and tracking
 
